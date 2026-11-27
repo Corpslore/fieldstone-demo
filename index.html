@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fieldstone — kit demo</title>
+    <meta name="description" content="Demo site for the web starter kit. Fieldstone is a fictional company." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/main-8-Gu-QBP.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/magnetic-CoBainxu.js">
+    <link rel="stylesheet" crossorigin href="./assets/magnetic-fOJvfYOR.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-AIyR2ga2.css">
+  </head>
+  <body>
+    <header class="nav">
+      <a href="#top" class="logo">Fieldstone</a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="btn btn--small" data-magnetic>Get a quote</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO: WebGL background + line reveal -->
+      <section class="hero" id="top" data-reveal-onload>
+        <canvas class="hero__bg" data-hero-scene data-colors="#0d0c10,#2f4a3a,#d9a441"></canvas>
+        <div class="hero__content">
+          <p class="eyebrow" data-reveal="fade">Timber-frame homes · Adirondacks</p>
+          <h1 data-reveal="lines">Built slowly.<br /><em>Built to outlast us.</em></h1>
+          <p class="lede" data-reveal="words">Six homes a year, framed by hand, from the first sketch to the last pegged joint.</p>
+          <div class="hero__cta" data-reveal="fade">
+            <a href="#contact" class="btn" data-magnetic>Start your project</a>
+            <a href="#work" class="link">See the work →</a>
+          </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true">Scroll</div>
+      </section>
+
+      <!-- STATS: count-up numbers -->
+      <section class="stats" aria-label="By the numbers">
+        <div class="stats__grid" data-reveal="stagger">
+          <div><span class="stat" data-count="84">0</span><span class="stat__label">homes finished</span></div>
+          <div><span class="stat" data-count="31" data-suffix=" yrs">0</span><span class="stat__label">in business</span></div>
+          <div><span class="stat" data-count="12400" data-suffix="+">0</span><span class="stat__label">joints cut by hand</span></div>
+        </div>
+      </section>
+
+      <!-- STATEMENT: big type, line-by-line -->
+      <section class="statement">
+        <h2 data-reveal="lines">We say no to most projects, so the ones we take get everything we have.</h2>
+      </section>
+
+      <!-- WORK: pinned horizontal scroll -->
+      <section class="work" id="work" data-horizontal>
+        <div class="work__track" data-track>
+          <div class="work__intro">
+            <p class="eyebrow">Selected work</p>
+            <h2>Recent homes</h2>
+            <p>Keep scrolling. The page moves sideways here.</p>
+          </div>
+          <article class="card" style="--a:#2f4a3a;--b:#d9a441"><div class="card__art"></div><h3>Lake Placid cabin</h3><p>1,900 sq ft · white oak</p></article>
+          <article class="card" style="--a:#3b2f4a;--b:#e07a5f"><div class="card__art"></div><h3>Saranac boathouse</h3><p>1,100 sq ft · eastern pine</p></article>
+          <article class="card" style="--a:#1f3b4d;--b:#a8dadc"><div class="card__art"></div><h3>Keene farmhouse</h3><p>2,600 sq ft · hemlock</p></article>
+          <article class="card" style="--a:#4a3b2f;--b:#f2cc8f"><div class="card__art"></div><h3>Wilmington studio</h3><p>640 sq ft · douglas fir</p></article>
+        </div>
+      </section>
+
+      <!-- PROCESS: staggered list + parallax shape -->
+      <section class="process" id="process">
+        <div class="process__shape" data-parallax="0.4" aria-hidden="true"></div>
+        <h2 data-reveal="lines">How a home gets built</h2>
+        <ol class="steps" data-reveal="stagger">
+          <li><span>01</span><h3>Walk the land</h3><p>We visit the site with you before anything is drawn.</p></li>
+          <li><span>02</span><h3>Draw it together</h3><p>Three rounds of plans, fixed price at the end.</p></li>
+          <li><span>03</span><h3>Cut the frame</h3><p>Every timber is cut in our shop over the winter.</p></li>
+          <li><span>04</span><h3>Raise it</h3><p>The frame goes up in a week. Your neighbors will come watch.</p></li>
+        </ol>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact" id="contact">
+        <h2 data-reveal="lines">Have land? Let's walk it.</h2>
+        <p data-reveal="fade">We book site visits about two months out.</p>
+        <a href="mailto:hello@example.com" class="btn btn--big" data-magnetic data-reveal="fade">hello@example.com</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Fieldstone is a fictional company. This page demos the web starter kit.</p>
+    </footer>
+
+  </body>
+</html>

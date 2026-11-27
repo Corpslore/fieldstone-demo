@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fieldstone — flagship demo</title>
+    <meta name="description" content="Flagship demo for the web starter kit. Fieldstone is a fictional company." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/flagship-fCQLwtuf.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/magnetic-CoBainxu.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-BxoHsI6G.js">
+    <link rel="stylesheet" crossorigin href="./assets/magnetic-fOJvfYOR.css">
+    <link rel="stylesheet" crossorigin href="./assets/flagship-DeFlTJ6a.css">
+  </head>
+  <body>
+    <canvas class="stage" data-stage aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a href="#top" class="logo">Fieldstone</a>
+      <a href="#end" class="btn btn--small" data-magnetic>Get a quote</a>
+    </header>
+
+    <nav class="hud" aria-label="Chapters">
+      <a href="#c1" data-hud="0"><span>01</span> Idea</a>
+      <a href="#c2" data-hud="1"><span>02</span> Shape</a>
+      <a href="#c3" data-hud="2"><span>03</span> Land</a>
+      <a href="#end" data-hud="3"><span>04</span> Home</a>
+    </nav>
+
+    <main class="story" data-story id="top">
+      <section class="chapter" id="c1" data-chapter>
+        <p class="eyebrow" data-reveal="fade">Timber-frame homes · Adirondacks</p>
+        <h1 data-reveal="lines">Every home starts as<br /><em>a thousand decisions.</em></h1>
+        <p class="lede" data-reveal="words">Move your cursor through them. Then scroll.</p>
+      </section>
+
+      <section class="chapter chapter--right" id="c2" data-chapter>
+        <p class="eyebrow" data-reveal="fade">02 · Shape</p>
+        <h2 data-reveal="lines">We pull them into<br /><em>one clear shape.</em></h2>
+        <p class="lede" data-reveal="words">Three rounds of drawings, a fixed price at the end, and no surprises after.</p>
+      </section>
+
+      <section class="chapter" id="c3" data-chapter>
+        <p class="eyebrow" data-reveal="fade">03 · Land</p>
+        <h2 data-reveal="lines">Then we fit it<br /><em>to the land.</em></h2>
+        <p class="lede" data-reveal="words">We walk your site before anything is drawn: light, slope, wind, the view from the kitchen.</p>
+      </section>
+
+      <section class="chapter chapter--end" id="end" data-chapter>
+        <h2 class="sr-only">Fieldstone</h2>
+        <div class="end" data-reveal="fade">
+          <p>Built slowly. Built to outlast us.</p>
+          <a href="mailto:hello@example.com" class="btn" data-magnetic>Walk your land with us</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Fieldstone is a fictional company. Demo of the web starter kit.</footer>
+
+  </body>
+</html>
