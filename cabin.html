@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fieldstone — step inside</title>
+    <meta name="description" content="Scroll-driven film demo for the web starter kit. Fieldstone is a fictional company." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;800;900&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/cabin-DY8qaT30.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/smooth-scroll-B0gS1xPe.js">
+    <link rel="stylesheet" crossorigin href="./assets/smooth-scroll-fOJvfYOR.css">
+    <link rel="stylesheet" crossorigin href="./assets/cabin-BFsq0qQs.css">
+  </head>
+  <body>
+    <div class="loader" data-loader>
+      <span class="loader__word">Fieldstone</span>
+      <span class="loader__pct" data-pct>0%</span>
+    </div>
+
+    <canvas class="film" data-film aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor" data-cursor aria-hidden="true"><span data-cursor-label>Scroll</span></div>
+
+    <header class="nav">
+      <a href="#" class="logo">Fieldstone</a>
+      <nav class="nav__links">
+        <span class="nav__meta">Timber homes · Adirondacks</span>
+        <a href="#end" class="pill">Get a quote</a>
+      </nav>
+    </header>
+
+    <!-- one block of copy per scene; main.js fades them in and out with the film -->
+    <div class="copy copy--right" data-copy="0">
+      <p class="kicker">01 — Arrival</p>
+      <h1 class="display">At the edge<br /><em>of the woods.</em></h1>
+      <p class="body">Six homes a year, set where the road ends and the quiet starts.</p>
+    </div>
+
+    <div class="copy copy--left" data-copy="1">
+      <p class="kicker">02 — Shelter</p>
+      <h2 class="display">Under one<br /><em>roofline.</em></h2>
+      <p class="body">Rafters you can count from the couch. Light from above, all winter long.</p>
+    </div>
+
+    <div class="copy copy--left copy--narrow" data-copy="2">
+      <p class="kicker">03 — Warmth</p>
+      <h2 class="display">Warmth,<br /><em>built in.</em></h2>
+      <p class="body">Every home is drawn around its fire, not the other way around.</p>
+    </div>
+
+    <div class="copy copy--right" data-copy="3" id="end">
+      <p class="kicker">04 — By hand</p>
+      <h2 class="display">Every joint<br /><em>by hand.</em></h2>
+      <a href="mailto:hello@example.com" class="pill pill--big">Walk your land with us</a>
+    </div>
+
+    <div class="progress" aria-hidden="true">
+      <span data-progress></span>
+    </div>
+
+    <!-- the scroll distance that drives the film -->
+    <main class="track" data-track></main>
+
+    <footer class="fine">Fieldstone is a fictional company. Footage: Pexels. Demo of the web starter kit.</footer>
+
+  </body>
+</html>
