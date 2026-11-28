@@ -8,10 +8,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;800;900&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/house-Afb58Sz-.js"></script>
+    <script type="module" crossorigin src="./assets/house-Dz3rygtf.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/smooth-scroll-B0gS1xPe.js">
+    <link rel="modulepreload" crossorigin href="./assets/three.module-B4z8sxO5.js">
     <link rel="stylesheet" crossorigin href="./assets/smooth-scroll-fOJvfYOR.css">
-    <link rel="stylesheet" crossorigin href="./assets/cabin-COryNzFf.css">
+    <link rel="stylesheet" crossorigin href="./assets/cabin-Dv0fvysv.css">
   </head>
   <body>
     <div class="loader" data-loader>
@@ -33,28 +34,42 @@
     </header>
 
     <!-- data-range = [start, end] of scroll progress (0..1) where this copy shows -->
-    <div class="copy copy--left" data-copy data-range="0,0.2">
+    <div class="copy copy--left" data-copy data-range="0,0.3">
       <p class="kicker">01 — Arrival</p>
       <h1 class="display">At the edge<br /><em>of the woods.</em></h1>
       <p class="body">Six homes a year, set where the road ends and the quiet starts.</p>
     </div>
 
-    <div class="copy copy--right" data-copy data-range="0.3,0.52">
+    <div class="copy copy--right" data-copy data-range="0.48,0.68">
       <p class="kicker">02 — Light</p>
       <h2 class="display">A wall<br /><em>of winter.</em></h2>
       <p class="body">The whole gable is glass, so the woods are part of every room.</p>
     </div>
 
-    <div class="copy copy--left" data-copy data-range="0.62,0.78">
+    <div class="copy copy--left" data-copy data-range="0.74,0.86">
       <p class="kicker">03 — Threshold</p>
       <h2 class="display">Step<br /><em>inside.</em></h2>
     </div>
 
-    <div class="copy copy--right" data-copy data-range="0.88,1.01" id="end">
+    <div class="copy copy--right" data-copy data-range="0.93,1.01" id="end">
       <p class="kicker">04 — Home</p>
       <h2 class="display">Built around<br /><em>the fire.</em></h2>
-      <a href="mailto:hello@example.com" class="pill pill--big">Walk your land with us</a>
+      <div class="cta-row"><button class="pill pill--big pill--solid" data-open-tour>Walk around the room</button><a href="mailto:hello@example.com" class="pill pill--big">Walk your land with us</a></div>
     </div>
+
+    <section class="tour" data-tour hidden aria-label="Room tour">
+      <canvas class="tour__canvas" data-tour-canvas></canvas>
+      <div class="tour__top">
+        <span class="tour__label" data-tour-label>Living room</span>
+        <button class="pill" data-tour-close aria-label="Close tour">Close ✕</button>
+      </div>
+      <nav class="tour__spots" aria-label="Spots">
+        <button class="pill" data-tour-goto="living">Living room</button>
+        <button class="pill" data-tour-goto="fireside">By the fire</button>
+        <button class="pill" data-tour-goto="dining">Dining</button>
+      </nav>
+      <p class="tour__hint">Drag to look around · Click a ring on the floor to walk there</p>
+    </section>
 
     <div class="progress" aria-hidden="true"><span data-progress></span></div>
 
